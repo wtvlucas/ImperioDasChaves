@@ -371,6 +371,34 @@ body {
     transform: translateY(-1px);
 }
 
+.zones-button {
+    padding: 1.2rem 3rem;
+    font-size: 0.8rem;
+    font-weight: 800;
+    background: linear-gradient(135deg, var(--primary-gold), var(--accent-gold));
+    color: #000;
+    border: none;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: var(--transition);
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.3);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    order: 4;
+    text-decoration: none;
+    display: inline-block;
+    margin-bottom: 1rem;
+}
+
+.zones-button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 15px 40px rgba(212, 175, 55, 0.5);
+}
+
+.zones-button:active {
+    transform: translateY(-1px);
+}
+
 /* ==================== SERVICES SECTION ==================== */
 
 .services {
@@ -865,6 +893,11 @@ body {
     }
 
     .cta-button {
+        padding: 1rem 2rem;
+        font-size: 1rem;
+    }
+
+    .zones-button {
         padding: 1rem 2rem;
         font-size: 1rem;
     }
