@@ -1,6 +1,14 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17981529245"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17981529245');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Abertura de portas 24 Horas. 25 anos de experiência em chaves, fechaduras e comandos. Serviço rápido e seguro. Contacte-nos!">
@@ -8,7 +16,20 @@
 
     <title>Império Das Chaves - Abertura de Portas 24 Horas</title>
     <link rel="stylesheet" href="style.css">
-    <link rel="icon" type="image/png" href="img/favicon.png">
+    <link rel="icon" type="image/png" href="img/favicon.png" sizes="48x48 96x96 144x144 192x192 480x480">
+
+    <script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+
+  gtag('consent', 'default', {
+    'ad_storage': 'denied',
+    'ad_user_data': 'denied',
+    'ad_personalization': 'denied',
+    'analytics_storage': 'denied'
+  });
+</script>
+
 </head>
 <body>
     <!-- NAVIGATION HEADER -->
@@ -283,6 +304,21 @@
         </div>
     </footer>
 
+    <!-- COOKIES CONSENT BANNER -->
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3 class="cookie-title">Consentimento de Cookies</h3>
+                <p class="cookie-description">Utilizamos cookies para melhorar a sua experiência no nosso site. Ao continuar a navegar, concorda com o uso de cookies. Conheça a nossa <a href="privacidade/" class="cookie-link">Política de Privacidade</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button onclick="acceptCookies()" class="cookie-btn accept">Aceitar</button>
+                <button onclick="rejectCookies()" class="cookie-btn reject">Recusar</button>
+            </div>
+            <button onclick="closeBanner()" class="cookie-close" title="Fechar">✕</button>
+        </div>
+    </div>
+
     <!-- WhatsApp Button -->
     <a href="https://wa.me/351938283498" target="_blank" class="whatsapp-button" title="Contacta-nos no WhatsApp">
         <svg width="60" height="60">       
@@ -290,6 +326,7 @@
         </svg>
     </a>
 
+    <script src="cookies.js"></script>
     <script src="script.js"></script>
 </body>
 </html>
