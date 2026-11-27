@@ -976,6 +976,140 @@ body {
     }
 }
 
+/* ==================== MAP SECTION ==================== */
+
+.map-section {
+    padding: 5rem 2rem;
+    background: var(--dark-bg);
+}
+
+.map-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    text-align: center;
+}
+
+.map-section .section-subtitle {
+    margin-bottom: 2.5rem;
+}
+
+.map-frame {
+    border: 2px solid rgba(212, 175, 55, 0.4);
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 10px 30px rgba(212, 175, 55, 0.15);
+    line-height: 0;
+}
+
+.map-frame iframe {
+    width: 100%;
+    height: 450px;
+    border: 0;
+}
+
+.map-link {
+    display: inline-block;
+    margin-top: 1.5rem;
+    color: var(--accent-gold);
+    text-decoration: none;
+    font-weight: 600;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.map-link:hover {
+    border-bottom-color: var(--accent-gold);
+}
+
+/* ==================== ZONES SECTION ==================== */
+
+.zones {
+    padding: 5rem 2rem;
+    background: linear-gradient(135deg, var(--card-bg), rgba(10, 10, 10, 0.95));
+    border-top: 2px solid var(--primary-gold);
+}
+
+.zones-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.zones-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+    gap: 1.5rem;
+}
+
+.zone-group {
+    background: rgba(212, 175, 55, 0.05);
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 12px;
+    padding: 1.5rem;
+    transition: var(--transition);
+}
+
+.zone-group:hover {
+    border-color: var(--primary-gold);
+}
+
+.zone-group h3 {
+    color: var(--primary-gold);
+    font-size: 1.15rem;
+    margin-bottom: 1rem;
+}
+
+.zone-group ul {
+    list-style: none;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.zone-group a {
+    display: inline-block;
+    padding: 0.35rem 0.75rem;
+    border: 1px solid rgba(212, 175, 55, 0.3);
+    border-radius: 999px;
+    color: var(--text-muted);
+    text-decoration: none;
+    font-size: 0.9rem;
+    transition: var(--transition);
+}
+
+.zone-group a:hover {
+    color: #000;
+    background: var(--primary-gold);
+    border-color: var(--primary-gold);
+}
+
+.zones-all {
+    text-align: center;
+    margin-top: 2.5rem;
+}
+
+.zones-all a {
+    color: var(--accent-gold);
+    font-weight: 600;
+    text-decoration: none;
+    border-bottom: 1px solid transparent;
+    transition: var(--transition);
+}
+
+.zones-all a:hover {
+    border-bottom-color: var(--accent-gold);
+}
+
+@media (max-width: 930px) {
+    .map-section,
+    .zones {
+        padding: 3rem 1.5rem;
+    }
+
+    .map-frame iframe {
+        height: 320px;
+    }
+}
+
 /* ==================== COOKIES CONSENT BANNER ==================== */
 
 .cookie-banner {
@@ -1106,6 +1240,19 @@ body {
 .cookie-close:hover {
     color: var(--accent-gold);
     transform: rotate(90deg) scale(1.2);
+}
+
+/* Desktop: reservar espaço à direita para o X não ficar por cima do botão Recusar */
+@media (min-width: 769px) {
+    .cookie-content {
+        padding-right: 3.5rem;
+    }
+
+    .cookie-close {
+        top: 50%;
+        right: 0;
+        margin-top: -16px;
+    }
 }
 
 /* ==================== COOKIES BANNER - TABLET ==================== */
