@@ -1249,9 +1249,8 @@ body {
     }
 
     .cookie-close {
-        top: 50%;
+        top: 0;
         right: 0;
-        margin-top: -16px;
     }
 }
 
@@ -1268,9 +1267,13 @@ body {
     }
 
     .cookie-close {
-        top: 0.75rem;
-        right: 0.75rem;
+        top: -0.5rem;
+        right: -0.25rem;
         font-size: 1.5rem;
+    }
+
+    .cookie-text {
+        padding-right: 2.5rem;
     }
 
     .cookie-buttons {
