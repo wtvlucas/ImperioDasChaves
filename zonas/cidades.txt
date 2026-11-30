@@ -68,6 +68,21 @@ Silva Escura
 Pedrouços
 Vila Nova da Telha
 
+# Vila do Conde
+Vila do Conde
+Azurara
+Mindelo
+Árvore
+Labruge
+Modivas
+
+# Póvoa de Varzim
+Póvoa de Varzim
+Aguçadoura
+Estela
+Rates
+Laúndos
+
 # Gondomar
 Gondomar
 Rio Tinto
@@ -191,15 +206,6 @@ Veiros
 Fermelã
 Pardilhó
 Salreu
-
-# Aveiro
-Aveiro
-
-# Ílhavo
-Ílhavo
-
-# Mealhada
-Mealhada
 
 # Braga
 Braga

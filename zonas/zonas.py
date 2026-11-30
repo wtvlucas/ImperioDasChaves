@@ -26,7 +26,7 @@ def criar_slug(texto):
 # ---------- Português: "em Gaia", "no Porto", "na Maia" ----------
 
 MASCULINO = {"Porto", "Minho", "Cávado", "Bonfim", "Bairro", "Olival", "Vale"}
-FEMININO = {"Maia", "Foz do Douro", "Madalena", "Senhora da Hora", "Lagoa", "Costa",
+FEMININO = {"Póvoa de Varzim", "Maia", "Foz do Douro", "Madalena", "Senhora da Hora", "Lagoa", "Costa",
             "Cruz", "Vitória", "Mealhada", "Ponte"}
 
 
@@ -54,8 +54,10 @@ SEDE = {"Vila Nova de Gaia": "Gaia"}
 VIZINHOS = {
     "Vila Nova de Gaia": ["Porto", "Espinho", "Santa Maria da Feira", "Gondomar"],
     "Porto": ["Gaia", "Matosinhos", "Maia", "Gondomar"],
-    "Matosinhos": ["Porto", "Maia"],
-    "Maia": ["Porto", "Matosinhos", "Valongo", "Santo Tirso"],
+    "Matosinhos": ["Porto", "Maia", "Vila do Conde"],
+    "Maia": ["Porto", "Matosinhos", "Valongo", "Santo Tirso", "Vila do Conde"],
+    "Vila do Conde": ["Póvoa de Varzim", "Matosinhos", "Maia"],
+    "Póvoa de Varzim": ["Vila do Conde", "Esposende", "Barcelos"],
     "Gondomar": ["Porto", "Valongo", "Gaia", "Paredes"],
     "Valongo": ["Gondomar", "Maia", "Paredes", "Santo Tirso"],
     "Paredes": ["Valongo", "Paços de Ferreira", "Lousada", "Gondomar"],
@@ -67,15 +69,12 @@ VIZINHOS = {
     "São João da Madeira": ["Santa Maria da Feira", "Oliveira de Azeméis"],
     "Oliveira de Azeméis": ["São João da Madeira", "Santa Maria da Feira", "Ovar", "Estarreja"],
     "Ovar": ["Espinho", "Santa Maria da Feira", "Estarreja", "Oliveira de Azeméis"],
-    "Estarreja": ["Ovar", "Aveiro", "Oliveira de Azeméis"],
-    "Aveiro": ["Ílhavo", "Estarreja", "Mealhada"],
-    "Ílhavo": ["Aveiro"],
-    "Mealhada": ["Aveiro"],
+    "Estarreja": ["Ovar", "Oliveira de Azeméis"],
     "Braga": ["Guimarães", "Vila Nova de Famalicão", "Barcelos"],
     "Guimarães": ["Braga", "Vila Nova de Famalicão", "Santo Tirso"],
     "Vila Nova de Famalicão": ["Braga", "Barcelos", "Santo Tirso", "Guimarães"],
-    "Barcelos": ["Braga", "Esposende", "Vila Nova de Famalicão"],
-    "Esposende": ["Barcelos", "Braga"],
+    "Barcelos": ["Braga", "Esposende", "Vila Nova de Famalicão", "Póvoa de Varzim"],
+    "Esposende": ["Barcelos", "Braga", "Póvoa de Varzim"],
     "Regiões": ["Braga", "Guimarães", "Vila Nova de Famalicão", "Barcelos", "Esposende"],
 }
 
