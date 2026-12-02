@@ -578,13 +578,13 @@ body {
     z-index: 900;
 }
 
-.whatsapp-button svg {
+.whatsapp-button img {
     filter: drop-shadow(0 0 15px rgba(212, 175, 55, 0.6)) drop-shadow(0 0 25px rgba(212, 175, 55, 0.3));
     transition: var(--transition);
     animation: whatsappGlow 2s ease-in-out infinite, whatsappBounce 5s ease-in-out infinite;
 }
 
-.whatsapp-button:hover svg {
+.whatsapp-button:hover img {
     filter: drop-shadow(0 0 25px rgba(212, 175, 55, 0.8)) drop-shadow(0 0 40px rgba(212, 175, 55, 0.5));
     transform: scale(1.1);
 }
@@ -618,7 +618,7 @@ body {
         height: 55px;
     }
 
-    .whatsapp-button svg {
+    .whatsapp-button img {
         width: 55px;
         height: 55px;
     }
@@ -1130,4 +1130,220 @@ body {
     .map-frame iframe {
         height: 320px;
     }
+}
+
+/* ==================== HERO: BOTÕES E CONFIANÇA ==================== */
+
+.hero-ctas {
+    order: 4;
+    display: flex;
+    gap: 1rem;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.cta-button {
+    text-decoration: none;
+    display: inline-block;
+}
+
+.hero-ctas .cta-button {
+    margin: 0;
+}
+
+.cta-whatsapp {
+    background: transparent;
+    color: var(--accent-gold);
+    border: 2px solid var(--primary-gold);
+    box-shadow: none;
+}
+
+.cta-whatsapp:hover {
+    background: rgba(212, 175, 55, 0.12);
+}
+
+.hero-call-note {
+    order: 5;
+    margin-top: 0.6rem;
+    font-size: 0.75rem;
+    color: var(--text-muted);
+}
+
+.hero-trust {
+    order: 5;
+    margin: 1rem 0 0.5rem;
+    font-size: 0.95rem;
+    color: var(--text-light);
+    text-align: center;
+}
+
+.hero-stars {
+    color: var(--accent-gold);
+    font-weight: 700;
+}
+
+/* ==================== CRÍTICAS ==================== */
+
+.reviews {
+    padding: 5rem 2rem;
+    background: var(--dark-bg);
+}
+
+.reviews-container {
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.reviews .section-subtitle {
+    margin-bottom: 2.5rem;
+}
+
+.reviews-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1.5rem;
+}
+
+.review-card {
+    margin: 0;
+    background: linear-gradient(135deg, var(--card-bg), rgba(212, 175, 55, 0.05));
+    border: 1px solid rgba(212, 175, 55, 0.2);
+    border-radius: 15px;
+    padding: 1.75rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
+.review-stars {
+    color: var(--accent-gold);
+    letter-spacing: 2px;
+    font-size: 1.1rem;
+}
+
+.review-text {
+    margin: 0;
+    color: var(--text-light);
+    line-height: 1.7;
+    font-size: 1rem;
+    flex: 1;
+}
+
+.review-author {
+    color: var(--text-muted);
+    font-size: 0.9rem;
+}
+
+/* ==================== BARRA DE LIGAR (TELEMÓVEL) ==================== */
+
+.call-bar {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .call-bar {
+        display: flex;
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 950;
+        gap: 0.5rem;
+        padding: 0.6rem;
+        padding-bottom: calc(0.6rem + env(safe-area-inset-bottom));
+        background: rgba(10, 10, 10, 0.96);
+        border-top: 2px solid var(--primary-gold);
+    }
+
+    .call-bar-btn {
+        flex: 1;
+        text-align: center;
+        padding: 0.9rem 0.5rem;
+        border-radius: 10px;
+        font-weight: 700;
+        font-size: 1rem;
+        text-decoration: none;
+        text-transform: uppercase;
+        letter-spacing: 0.5px;
+    }
+
+    .call-bar-phone {
+        background: linear-gradient(135deg, var(--primary-gold), var(--accent-gold));
+        color: #000;
+    }
+
+    .call-bar-whatsapp {
+        background: #25D366;
+        color: #fff;
+    }
+
+    /* O botão redondo do WhatsApp fica na barra, por isso escondemos o flutuante */
+    .whatsapp-button {
+        display: none;
+    }
+
+    body {
+        padding-bottom: 76px;
+    }
+}
+
+/* ==================== TELEMÓVEL: PÁGINA MAIS CURTA ==================== */
+
+@media (max-width: 600px) {
+    .services-grid {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 0.75rem;
+        padding: 0;
+    }
+
+    .service-card {
+        padding: 1rem 0.75rem;
+    }
+
+    .service-icon {
+        width: 70px;
+        height: 70px;
+        margin-bottom: 0.75rem;
+    }
+
+    .service-title {
+        font-size: 0.95rem;
+        margin-bottom: 0.5rem;
+    }
+
+    .service-description {
+        font-size: 0.8rem;
+        line-height: 1.45;
+    }
+
+    .zones-button {
+        padding: 0.7rem 1rem;
+        font-size: 0.7rem;
+        margin-bottom: 0;
+    }
+
+    .service-card br {
+        display: none;
+    }
+
+    .reviews {
+        padding: 3rem 1.25rem;
+    }
+
+    .hero-trust {
+        font-size: 0.85rem;
+        padding: 0 1rem;
+    }
+
+    /* Na página inicial mostramos só os primeiros grupos de zonas; o resto está em "Ver todas as zonas" */
+    #zonas .zone-group:nth-child(n+5) {
+        display: none;
+    }
+}
+
+/* O ícone do WhatsApp tem margem transparente à volta; aumentamos para o círculo ficar com ~60px */
+.whatsapp-button img {
+    width: 84px;
+    height: 84px;
+    max-width: none;
 }

@@ -30,11 +30,7 @@ document.addEventListener('click', (e) => {
 
 const contactBtn = document.getElementById('contactBtn');
 
-contactBtn.addEventListener('click', () => {
-    // Scroll to contact section
-    const contactSection = document.getElementById('contact');
-    contactSection.scrollIntoView({ behavior: 'smooth' });
-});
+// O botão principal é um link "tel:" — liga diretamente, não precisa de JavaScript.
 
 // ==================== SMOOTH SCROLL FOR NAV LINKS ==================== 
 
@@ -55,14 +51,15 @@ navLinks.forEach(link => {
 // ==================== SCROLL ANIMATIONS ==================== 
 
 const observerOptions = {
-    threshold: 0.1,
-    rootMargin: '0px 0px -50px 0px'
+    threshold: 0,
+    // Começa a animação um pouco antes de o cartão entrar no ecrã, para nunca se ver o espaço vazio
+    rootMargin: '0px 0px 150px 0px'
 };
 
 const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
         if (entry.isIntersecting) {
-            entry.target.style.animation = 'slideUp 0.8s ease-out forwards';
+            entry.target.style.animation = 'slideUp 0.4s ease-out forwards';
             observer.unobserve(entry.target);
         }
     });
@@ -191,3 +188,22 @@ if (cidadeParam) {
     // Atualizar page title
     document.title = `Abertura de Portas 24h em ${cidadeFormatada} - Império Das Chaves`;
 }
+
+// ==================== CONVERSÕES GOOGLE ADS (cliques em Ligar e WhatsApp) ====================
+// Contar conversões não gasta saldo: o Google Ads cobra só os cliques nos anúncios.
+// Para ativar: no Google Ads, cria duas ações de conversão do tipo "Website" (contagem: "Uma")
+// e cola aqui o "send_to" de cada uma (fica no formato 'AW-17981529245/AbCdEf...').
+// Enquanto estiverem vazios, nada é enviado.
+const CONVERSOES_ADS = {
+    ligar: '',
+    whatsapp: ''
+};
+
+document.addEventListener('click', (e) => {
+    const link = e.target.closest('a[href^="tel:"], a[href*="wa.me/"]');
+    if (!link || typeof gtag !== 'function') return;
+    const tipo = link.getAttribute('href').startsWith('tel:') ? 'ligar' : 'whatsapp';
+    if (CONVERSOES_ADS[tipo]) {
+        gtag('event', 'conversion', { send_to: CONVERSOES_ADS[tipo] });
+    }
+});

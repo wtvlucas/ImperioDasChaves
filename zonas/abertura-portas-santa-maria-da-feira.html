@@ -1,6 +1,33 @@
 <!DOCTYPE html>
 <html lang="pt-PT">
 <head>
+    <!-- Google Ads: o consentimento tem de ser definido antes da etiqueta -->
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('consent', 'default', {
+        'ad_storage': 'denied',
+        'ad_user_data': 'denied',
+        'ad_personalization': 'denied',
+        'analytics_storage': 'denied'
+      });
+      try {
+        if (localStorage.getItem('imperiodaschaves_cookies_consent') === 'accepted') {
+          gtag('consent', 'update', {
+            'ad_storage': 'granted',
+            'ad_user_data': 'granted',
+            'ad_personalization': 'granted',
+            'analytics_storage': 'granted'
+          });
+        }
+      } catch (e) {}
+    </script>
+    <script async src="https://www.googletagmanager.com/gtag/js?id=AW-17981529245"></script>
+    <script>
+      gtag('js', new Date());
+
+      gtag('config', 'AW-17981529245');
+    </script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta name="description" content="Abertura de portas 24 horas em Santa Maria da Feira. Troca de fechaduras, portas blindadas, duplicação de chaves e comandos. 25 anos de experiência. Ligue 938 283 498.">
@@ -45,7 +72,8 @@
       }
     }
     </script>
-    <link rel="stylesheet" href="../style.css">
+    <link rel="stylesheet" href="../style.css?v=2">
+    <link rel="stylesheet" href="../cookies.css?v=2">
     <link rel="icon" type="image/png" href="../img/favicon.png">
 </head>
 <body>
@@ -99,7 +127,12 @@
             <img src="../img/logo.png" alt="Império Das Chaves - abertura de portas em Santa Maria da Feira" class="hero-logo">
             <img src="../img/logo_imperio.png" alt="Império Das Chaves" class="hero-title-logo">
             <h1 class="hero-subtitle" id="hero-subtitle">Abertura de Portas 24 Horas em Santa Maria da Feira</h1>
-            <a href="tel:+351938283498" class="cta-button" id="contactBtn">Contacte-nos</a>
+            <div class="hero-ctas">
+                <a href="tel:+351938283498" class="cta-button" id="contactBtn">Ligar 938 283 498</a>
+                <a href="https://wa.me/351938283498" target="_blank" rel="noopener noreferrer" class="cta-button cta-whatsapp">WhatsApp</a>
+            </div>
+            <p class="hero-call-note">Chamada para rede móvel nacional</p>
+            <p class="hero-trust"><span class="hero-stars">★ 4,9</span> no Google (35 críticas) · 25 anos de experiência · 24h, todos os dias</p>
             <p class="hero-description">Abertura de Portas • Duplicação de Chaves • Programação de Comandos</p>
             <div class="hero-social-icons">
                 <a href="https://www.instagram.com/imperiodaschaves.pt" target="_blank" rel="noopener noreferrer" class="social-link" title="Instagram">
@@ -142,6 +175,37 @@
         </div>
     </section>
 
+    <!-- REVIEWS SECTION (críticas reais do Google, resumidas) -->
+    <section id="criticas" class="reviews">
+        <div class="reviews-container">
+            <h2 class="section-title">O Que Dizem os Clientes</h2>
+            <p class="section-subtitle"><span class="hero-stars">★ 4,9</span> em 35 críticas no Google</p>
+            <div class="reviews-grid">
+                <figure class="review-card">
+                    <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+                    <blockquote class="review-text">“Excelente serviço desde o tempo de chegar (10min) ao tempo de resolver o problema.”</blockquote>
+                    <figcaption class="review-author">José S. · Google</figcaption>
+                </figure>
+                <figure class="review-card">
+                    <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+                    <blockquote class="review-text">“Requisitamos o serviço a um domingo à noite e foram super rápidos a chegar! Muito profissionais e eficazes!”</blockquote>
+                    <figcaption class="review-author">Joana M. · Google</figcaption>
+                </figure>
+                <figure class="review-card">
+                    <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+                    <blockquote class="review-text">“Foi a empresa com melhor preço e uma qualidade e atendimento fantástico.”</blockquote>
+                    <figcaption class="review-author">Sofia S. · Google</figcaption>
+                </figure>
+                <figure class="review-card">
+                    <div class="review-stars" aria-label="5 estrelas">★★★★★</div>
+                    <blockquote class="review-text">“Fui fazer uma segunda chave para o meu automóvel (…) Recomendo vivamente o serviço excepcional prestado!”</blockquote>
+                    <figcaption class="review-author">Bruno S. · Google</figcaption>
+                </figure>
+            </div>
+            <p class="zones-all"><a href="https://www.google.com/maps?cid=12146312375947775606" target="_blank" rel="noopener noreferrer">Ver todas as críticas no Google &rarr;</a></p>
+        </div>
+    </section>
+
     <!-- SERVICES SECTION -->
     <section id="services" class="services">
         <div class="services-container">
@@ -153,7 +217,7 @@
                 <!-- Serviço 1 -->
                 <div class="service-card">
                     <div class="service-icon">
-                        <img src="../img/service/abertura.png" alt="Abertura de Portas">
+                        <img src="../img/service/abertura.jpg" alt="Abertura de Portas">
                     </div>
                     <h3 class="service-title">Abertura de Portas 24H em Santa Maria da Feira</h3>
                     <p class="service-description">Abertura rápida e segura de portas. Serviço disponível 24 horas para emergências.</p>
@@ -163,7 +227,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/dup_chaves.png" alt="Duplicação de chaves">
+                        <img src="../img/service/dup_chaves.jpg" alt="Duplicação de chaves">
                     </div>
                     <h3 class="service-title">Duplicação de Chaves</h3>
                     <p class="service-description">Duplicação e corte de chaves residenciais.</p>
@@ -173,7 +237,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/fechaduras.png" alt="Venda, Colocação e Reparação de Fechaduras">
+                        <img src="../img/service/fechaduras.jpg" alt="Venda, Colocação e Reparação de Fechaduras">
                     </div>
                     <h3 class="service-title">Venda, Colocação e Reparação de Fechaduras</h3>
                     <p class="service-description">Venda e colocação de fechaduras de qualidade. Diagnóstico e reparação de fechaduras danificadas. Substituição de cilindros e segredos.</p>
@@ -184,7 +248,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/judicial.png" alt="Aberturas judiciais">
+                        <img src="../img/service/judicial.jpg" alt="Aberturas judiciais">
                     </div>
                     <h3 class="service-title">Aberturas Judiciais</h3>
                     <p class="service-description">Abertura de portas em casos judiciais.</p>
@@ -195,7 +259,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/matriculas.png" alt="Matrículas, carimbos e placas de identificação">
+                        <img src="../img/service/matriculas.jpg" alt="Matrículas, carimbos e placas de identificação">
                     </div>
                     <h3 class="service-title">Matrículas, Carimbos e Placas de Identificação</h3>
                     <p class="service-description">Matrículas, carimbos e placas de identificação e informação.</p>
@@ -206,7 +270,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/chaves_auto.png" alt="Duplicação de chaves auto">
+                        <img src="../img/service/chaves_auto.jpg" alt="Duplicação de chaves auto">
                     </div>
                     <h3 class="service-title">Duplicação de Chaves Auto</h3>
                     <p class="service-description">Duplicação, corte e programação de chaves automóveis para a maioria das marcas.</p>
@@ -216,7 +280,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/ignicao.png" alt="Reparação de fechos e ignições automóveis">
+                        <img src="../img/service/ignicao.jpg" alt="Reparação de fechos e ignições automóveis">
                     </div>
                     <h3 class="service-title">Reparação de Fechos e Ignições Automóveis</h3>
                     <p class="service-description">Diagnóstico e reparação de fechos, cilindros e ignições auto.</p>
@@ -227,7 +291,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/portas_blindadas.png" alt="Fechaduras para Portas Blindadas">
+                        <img src="../img/service/portas_blindadas.jpg" alt="Fechaduras para Portas Blindadas">
                     </div>
                     <h3 class="service-title">Fechaduras e Cilindros para Portas Blindadas</h3>
                     <p class="service-description">Venda, colocação e reparação de fechaduras, cilindros e segredos para portas blindadas de alta segurança.</p>
@@ -236,7 +300,7 @@
                  <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/conversao.png" alt="Conversão de Portas Blindadas">
+                        <img src="../img/service/conversao.jpg" alt="Conversão de Portas Blindadas">
                     </div>
                     <h3 class="service-title">Conversão de Portas Blindadas</h3>
                     <p class="service-description">Conversão de portas blindadas para sistemas mais modernos e seguros.</p>
@@ -246,7 +310,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/cofre.png" alt="Venda e colocação de cofres">
+                        <img src="../img/service/cofre.jpg" alt="Venda e colocação de cofres">
                     </div>
                     <h3 class="service-title">Venda e Colocação de Cofres</h3>
                     <p class="service-description">Fornecimento e instalação profissional de cofres domésticos e comerciais.</p>
@@ -257,7 +321,7 @@
                 <div class="service-card">
                     
                     <div class="service-icon">
-                        <img src="../img/service/comandos_garagem.png" alt="Duplicação e programação de comandos de garagem">
+                        <img src="../img/service/comandos_garagem.jpg" alt="Duplicação e programação de comandos de garagem">
                     </div>
                     <h3 class="service-title">Duplicação e Programação de Comandos</h3>
                     <p class="service-description">Duplicação e programação de comandos de portões e garagens.</p>
@@ -348,12 +412,32 @@
     </footer>
 
     <!-- WhatsApp Button -->
-    <a href="https://wa.me/351938283498" target="_blank" class="whatsapp-button" title="Contacta-nos no WhatsApp">
-        <svg width="60" height="60">       
-            <image xlink:href="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" src="yourfallback.png" width="60" height="60"/>    
-        </svg>
+    <a href="https://wa.me/351938283498" target="_blank" rel="noopener noreferrer" class="whatsapp-button" title="Contacta-nos no WhatsApp">
+        <img src="../img/whatsapp.png" alt="WhatsApp" width="60" height="60">
     </a>
 
-    <script src="../script.js"></script>
+    <!-- Barra fixa para ligar (só no telemóvel) -->
+    <div class="call-bar">
+        <a href="tel:+351938283498" class="call-bar-btn call-bar-phone">Ligar agora</a>
+        <a href="https://wa.me/351938283498" target="_blank" rel="noopener noreferrer" class="call-bar-btn call-bar-whatsapp">WhatsApp</a>
+    </div>
+
+    <!-- COOKIES CONSENT BANNER -->
+    <div id="cookieBanner" class="cookie-banner">
+        <div class="cookie-content">
+            <div class="cookie-text">
+                <h3 class="cookie-title">Consentimento de Cookies</h3>
+                <p class="cookie-description">Utilizamos cookies para melhorar a sua experiência no nosso site. Ao continuar a navegar, concorda com o uso de cookies. Conheça a nossa <a href="../privacidade/" class="cookie-link">Política de Privacidade</a>.</p>
+            </div>
+            <div class="cookie-buttons">
+                <button onclick="acceptCookies()" class="cookie-btn accept">Aceitar</button>
+                <button onclick="rejectCookies()" class="cookie-btn reject">Recusar</button>
+            </div>
+            <button onclick="closeBanner()" class="cookie-close" title="Fechar">✕</button>
+        </div>
+    </div>
+
+    <script src="../cookies.js?v=2"></script>
+    <script src="../script.js?v=2"></script>
 </body>
 </html>
