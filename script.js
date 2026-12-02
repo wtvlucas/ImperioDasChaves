@@ -38,8 +38,10 @@ const navLinks = document.querySelectorAll('.nav-link');
 
 navLinks.forEach(link => {
     link.addEventListener('click', (e) => {
-        e.preventDefault();
         const targetId = link.getAttribute('href');
+        // Links para outras páginas (ex.: Zonas nas páginas de zona) seguem normalmente
+        if (!targetId.startsWith('#')) return;
+        e.preventDefault();
         const targetSection = document.querySelector(targetId);
         
         if (targetSection) {

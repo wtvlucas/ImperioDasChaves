@@ -176,20 +176,34 @@ body {
 .hamburger {
     display: none;
     flex-direction: column;
+    align-items: center;
+    justify-content: center;
     cursor: pointer;
     gap: 6px;
+    /* área de toque de 44x44, um pouco afastada do número */
+    width: 44px;
+    height: 44px;
+    flex-shrink: 0;
+    margin-left: 0.5rem;
+    border-radius: 10px;
+    transition: var(--transition);
 }
 
 .hamburger span {
-    width: 25px;
+    width: 26px;
     height: 3px;
     background: var(--primary-gold);
-    transition: var(--transition);
+    transition: transform 0.3s ease, opacity 0.2s ease;
     border-radius: 2px;
 }
 
+.hamburger.active {
+    background: rgba(212, 175, 55, 0.12);
+}
+
+/* X centrado: as barras de cima e de baixo descem/sobem 9px (3px altura + 6px espaço) até ao meio e rodam */
 .hamburger.active span:nth-child(1) {
-    transform: rotate(45deg) translate(10px, 10px);
+    transform: translateY(9px) rotate(45deg);
 }
 
 .hamburger.active span:nth-child(2) {
@@ -197,7 +211,7 @@ body {
 }
 
 .hamburger.active span:nth-child(3) {
-    transform: rotate(-45deg) translate(7px, -7px);
+    transform: translateY(-9px) rotate(-45deg);
 }
 
 .mobile-menu {
@@ -1290,42 +1304,6 @@ body {
 /* ==================== TELEMÓVEL: PÁGINA MAIS CURTA ==================== */
 
 @media (max-width: 600px) {
-    .services-grid {
-        grid-template-columns: repeat(2, 1fr);
-        gap: 0.75rem;
-        padding: 0;
-    }
-
-    .service-card {
-        padding: 1rem 0.75rem;
-    }
-
-    .service-icon {
-        width: 70px;
-        height: 70px;
-        margin-bottom: 0.75rem;
-    }
-
-    .service-title {
-        font-size: 0.95rem;
-        margin-bottom: 0.5rem;
-    }
-
-    .service-description {
-        font-size: 0.8rem;
-        line-height: 1.45;
-    }
-
-    .zones-button {
-        padding: 0.7rem 1rem;
-        font-size: 0.7rem;
-        margin-bottom: 0;
-    }
-
-    .service-card br {
-        display: none;
-    }
-
     .reviews {
         padding: 3rem 1.25rem;
     }
@@ -1346,4 +1324,28 @@ body {
     width: 84px;
     height: 84px;
     max-width: none;
+}
+
+/* ==================== MENU: 5 LINKS ==================== */
+
+.header-phone,
+.phone-subtitle {
+    white-space: nowrap;
+}
+
+/* Com 5 links o menu já não cabe ao lado do número em ecrãs médios: usa o menu ☰ */
+@media (max-width: 1150px) {
+    .nav-menu {
+        display: none !important;
+    }
+
+    .hamburger {
+        display: flex !important;
+    }
+}
+
+@media (min-width: 1151px) {
+    .mobile-menu {
+        display: none !important;
+    }
 }
